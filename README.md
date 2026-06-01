@@ -2,8 +2,7 @@
 
 <div align="center">
 
-[
-[
+
 
 **Python Backend Developer | AI Agents · Automação · LLMs · APIs**
 
